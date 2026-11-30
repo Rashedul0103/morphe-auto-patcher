@@ -21,7 +21,7 @@
     "status": "failed",
     "stage": "apk_acquisition",
     "reason": "All automatic APK providers failed for the exact requested version.",
-    "updated_at": 1796015686
+    "updated_at": 1796061042
   },
   "apk_acquisition": {
     "status": "manual_required",
@@ -33,6 +33,11 @@
       "https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-30-53-release/youtube-music-9-30-53-4-android-apk-download/"
     ],
     "attempts": [
+      {
+        "provider": "stock_release",
+        "status": "download_failed",
+        "error": "no assets to download"
+      },
       {
         "provider": "apkmirror",
         "version": "9.30.53",
