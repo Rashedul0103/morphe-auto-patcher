@@ -163,8 +163,14 @@
   },
   {
     "options": [],
-    "name": "Swipeable Custom Top Row",
-    "description": "\u6ed1\u52d5\u9375\u76e4\u7b2c\u4e00\u6392\uff0c\u5728\u539f\u751f\u5217\u8207\u53ef\u81ea\u8a02\u6587\u5b57/JavaScript \u5217\u4e4b\u9593\u5207\u63db",
+    "name": "Snippets & Scripts",
+    "description": "\u900f\u904e\u5de5\u5177\u5217\u61f8\u6d6e\u9762\u677f\u8f38\u5165\u5e38\u7528\u6587\u5b57\u7247\u6bb5\u6216\u57f7\u884c JavaScript \u8173\u672c",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Second Toolbar Row",
+    "description": "\u65b0\u589e\u5e38\u99d0\u7684\u7b2c\u4e8c\u6392 Gboard \u5de5\u5177\u5217\u6309\u9215\uff0c\u6253\u5b57\u51fa\u73fe\u5019\u9078\u5b57\u6642\u4e5f\u4e0d\u6703\u6d88\u5931",
     "enabled": true
   },
   {
