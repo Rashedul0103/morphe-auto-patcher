@@ -55,6 +55,12 @@
   },
   {
     "options": [],
+    "name": "Casting",
+    "description": "Adds options to keep the Cast session connected when selecting a different video or closing the player, and to cast without ads. Casting without ads requires YouTube 21.23 or newer",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Channel search",
     "description": "Adds an option to search inside the channel that is currently open instead of searching all of YouTube",
     "enabled": true
@@ -139,6 +145,12 @@
   },
   {
     "options": [],
+    "name": "Mark as watched",
+    "description": "Adds an item to the menus of videos in the feeds that adds the video to your watch history without playing it",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "On-the-go player",
     "description": "Adds an option to open a panel with large playback controls from the On-the-go item of the video player menu. While the panel is open, the lock screen media controls have seek buttons",
     "enabled": true
@@ -164,7 +176,7 @@
   {
     "options": [],
     "name": "Playlist improvements",
-    "description": "Adds options to widen playlist drag handles, reorder videos by long press, and hide removal confirmations",
+    "description": "Adds options to widen playlist drag handles, reorder videos by long press, hide removal confirmations, and restore the old button that opens the playlist below the player",
     "enabled": true
   },
   {
@@ -212,13 +224,7 @@
   {
     "options": [],
     "name": "Seekbar",
-    "description": "Adds options to show old seekbar thumbnails, disable precise seeking when swiping up on the seekbar, slide to seek instead of playing at 2x speed when pressing and holding, tapping the player seekbar to seek, hiding the video player seekbar, enabling seeking in live streams, customizing the seekbar thumb with an image or GIF, and expanding the live stream DVR duration",
-    "enabled": true
-  },
-  {
-    "options": [],
-    "name": "Skip live Shorts",
-    "description": "Automatically skips live streams that appear in the Shorts feed",
+    "description": "Adds options to show old seekbar thumbnails, disable precise seeking when swiping up on the seekbar, slide to seek instead of playing at 2x speed when pressing and holding, tapping the player seekbar to seek, hiding the video player seekbar, enabling seeking in live streams, customizing the seekbar thumb with an image or GIF, moving the seekbar progress continuously, and expanding the live stream DVR duration",
     "enabled": true
   },
   {
@@ -240,7 +246,7 @@
         "title": "App name",
         "description": "Custom app name.",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": null,
         "values": null
       },
@@ -249,7 +255,7 @@
         "title": "Custom icon",
         "description": "\n            Folder with images to use as a custom icon.\n            \n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - mipmap-mdpi\n- mipmap-hdpi\n- mipmap-xhdpi\n- mipmap-xxhdpi\n- mipmap-xxxhdpi\n            \n            Each of the folders must contain all of the following files:\n            morphe_adaptive_background_custom.png\nmorphe_adaptive_foreground_custom.png\n            \n            The image dimensions must be as follows:\n            - mipmap-mdpi: 108x108 px\n- mipmap-hdpi: 162x162 px\n- mipmap-xhdpi: 216x216 px\n- mipmap-xxhdpi: 324x324 px\n- mipmap-xxxhdpi: 432x432 px\n\n            Optionally, the path contains a 'drawable' folder with a monochrome icon file:\n            morphe_adaptive_monochrome_custom.xml\n\n            Optionally, the path contains a notification icon in one of the following formats:\n            - XML vector drawable placed in 'drawable':\n              morphe_notification_icon_custom.xml\n            - PNG raster images placed in the matching 'drawable-<dpi>' folders:\n              - drawable-mdpi/morphe_notification_icon_custom.png (24x24 px)\n- drawable-hdpi/morphe_notification_icon_custom.png (36x36 px)\n- drawable-xhdpi/morphe_notification_icon_custom.png (48x48 px)\n- drawable-xxhdpi/morphe_notification_icon_custom.png (72x72 px)\n- drawable-xxxhdpi/morphe_notification_icon_custom.png (96x96 px)\n        ",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": null,
         "values": null
       },
@@ -258,7 +264,7 @@
         "title": "App icon",
         "description": "\n            The app icon to use, including the notification icon.\n\n            'Automatic' uses the custom icon if one is provided, and otherwise 'Black'.\n            Select 'Original' to keep the icon of the unpatched app.\n\n            The icon can be changed later in the app settings, but only for the launcher.\n            Android Auto, the app list of the system settings and the apk file always show\n            the icon chosen here, and a mounted (root) installation can only change it by\n            patching again.\n        ",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": null,
         "values": {
           "Automatic": null,
@@ -283,7 +289,7 @@
         "title": "Custom header logo",
         "description": "\n            Folder with images to use as a custom header logo.\n\n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - drawable-hdpi\n- drawable-xhdpi\n- drawable-xxhdpi\n- drawable-xxxhdpi\n\n            Each of the folders must contain the following file(s):\n            - morphe_header_custom_light.png\n- morphe_header_custom_dark.png\n\n            Required dimensions:\n            - drawable-hdpi: 194x72 px\n- drawable-xhdpi: 258x96 px\n- drawable-xxhdpi: 387x144 px\n- drawable-xxxhdpi: 512x192 px\n        ",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": null,
         "values": null
       }
@@ -305,7 +311,7 @@
         "title": "Hide Search app shortcut",
         "description": "Permanently hides the shortcut to open Search when long pressing the app icon in your launcher.",
         "required": false,
-        "type": "kotlin.Boolean",
+        "type": "boolean (Kotlin reflection is not available)",
         "default": false,
         "values": null
       },
@@ -314,7 +320,7 @@
         "title": "Hide Subscriptions app shortcut",
         "description": "Permanently hides the shortcut to open Subscriptions when long pressing the app icon in your launcher.",
         "required": false,
-        "type": "kotlin.Boolean",
+        "type": "boolean (Kotlin reflection is not available)",
         "default": false,
         "values": null
       }
@@ -356,7 +362,7 @@
   {
     "options": [],
     "name": "Disable auto feed refresh",
-    "description": "Adds an option to stop feeds from refreshing automatically after they become outdated",
+    "description": "Adds options to stop the Home and Subscriptions feeds from refreshing automatically after they become outdated, to keep the watch history when a Short opened from it is closed (YouTube 21.30 and newer), and to stop the Home feed from refreshing when the Home button is tapped",
     "enabled": true
   },
   {
@@ -468,7 +474,7 @@
         "title": "Hide Shorts app shortcut",
         "description": "Permanently hides the shortcut to open Shorts when long pressing the app icon in your launcher.",
         "required": false,
-        "type": "kotlin.Boolean",
+        "type": "boolean (Kotlin reflection is not available)",
         "default": false,
         "values": null
       },
@@ -477,7 +483,7 @@
         "title": "Hide Shorts widget",
         "description": "Permanently hides the launcher widget Shorts button.",
         "required": false,
-        "type": "kotlin.Boolean",
+        "type": "boolean (Kotlin reflection is not available)",
         "default": false,
         "values": null
       }
@@ -589,7 +595,7 @@
         "title": "Custom icons",
         "description": "\n    Zip file with icons to use as the 'Custom' icon style.\n\n    Each icon is named after the icon it replaces, such as 'morphe_yt_copy.xml'.\n    An icon is a vector drawable (.xml), or a white square PNG image (.png, 96x96 pixels is recommended).\n    Icons missing from the file keep the 'Automatic' style.\n",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": null,
         "values": null
       }
@@ -648,8 +654,14 @@
   },
   {
     "options": [],
+    "name": "Shorts action buttons",
+    "description": "Adds Clear Screen and Download buttons to the Shorts player. The Clear Screen button works with YouTube 21.20 and newer",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Shorts autoplay",
-    "description": "Adds options to automatically play the next Short",
+    "description": "Adds options to automatically play the next Short, and a Shorts player menu item to turn it on or off",
     "enabled": true
   },
   {
@@ -659,13 +671,19 @@
         "title": "Custom icons",
         "description": "\n    Zip file with icons to use as the 'Custom' icon style.\n\n    Each icon is named after the icon it replaces, such as 'morphe_shorts_heart.xml'.\n    An icon is a vector drawable (.xml), or a white square PNG image (.png, 96x96 pixels is recommended).\n    Icons missing from the file keep the 'Automatic' style.\n",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": null,
         "values": null
       }
     ],
     "name": "Shorts icon style",
     "description": "Adds an option to change the style of the Shorts action button icons.",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Enable Shorts scrolling in incognito",
+    "description": "Adds an option to scroll through Shorts while in incognito mode",
     "enabled": true
   },
   {
@@ -701,7 +719,7 @@
   {
     "options": [],
     "name": "Hide status bar",
-    "description": "Adds an option to hide the system status bar. Swipe down from the top edge to show it for a moment",
+    "description": "Adds options to hide the system status bar, always or only in the tabletop mode of foldable devices. Swipe down from the top edge to show it for a moment",
     "enabled": true
   },
   {
@@ -711,7 +729,7 @@
         "title": "Dark theme color",
         "description": "Can be a hex color (#RRGGBB) or a color resource reference. Setting a color of either theme applies both while patching and removes the in-app theme color settings.",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": "in-app",
         "values": {
           "Change in the app": "in-app",
@@ -736,7 +754,7 @@
         "title": "Light theme color",
         "description": "Can be a hex color (#RRGGBB) or a color resource reference. Setting a color of either theme applies both while patching and removes the in-app theme color settings.",
         "required": false,
-        "type": "kotlin.String",
+        "type": "java.lang.String (Kotlin reflection is not available)",
         "default": "in-app",
         "values": {
           "Change in the app": "in-app",
@@ -812,6 +830,12 @@
     "name": "Open links externally",
     "description": "Adds an option to always open links in your browser instead of with the in-app browser",
     "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Open shared links",
+    "description": "Adds YouTube to the share menu of other apps, to open YouTube links in shared text",
+    "enabled": false
   },
   {
     "options": [],
