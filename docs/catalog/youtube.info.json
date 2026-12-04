@@ -23,7 +23,7 @@
     "status": "failed",
     "stage": "apk_acquisition",
     "reason": "All automatic APK providers failed for the exact requested version.",
-    "updated_at": 1796290655
+    "updated_at": 1796367745
   },
   "apk_acquisition": {
     "status": "manual_required",
@@ -48,7 +48,7 @@
         "status": "seed_resolve_failed",
         "via": "morphe_api:arm64-v8a",
         "seed_url": "https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-40-161-release/youtube-21-40-161-5-android-apk-download/",
-        "error": "Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+        "error": "HTTP 403: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-40-161-release/youtube-21-40-161-5-android-apk-download/"
       },
       {
         "provider": "apkmirror",
