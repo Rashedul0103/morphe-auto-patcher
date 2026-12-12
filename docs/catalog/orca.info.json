@@ -19,7 +19,7 @@
     "status": "failed",
     "stage": "apk_acquisition",
     "reason": "All automatic APK providers failed for the exact requested version.",
-    "updated_at": 1797050996
+    "updated_at": 1797110301
   },
   "apk_acquisition": {
     "status": "manual_required",
@@ -28,17 +28,9 @@
     "package": "com.facebook.orca",
     "apk_arch": "auto",
     "manual_urls": [
-      "https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-580-0-0-49-91-release/facebook-messenger-580-0-0-49-91-19-android-apk-download/"
+      "https://google.com/search?q=%22com.facebook.orca%22+%22580.0.0.49.91%22+nodpi+%28site%3Aapkmirror.com+OR+site%3Auptodown.com+OR+site%3Aapkpure.com+OR+site%3Aapkcombo.com%29"
     ],
     "attempts": [
-      {
-        "provider": "apkmirror",
-        "version": "580.0.0.49.91",
-        "status": "seed_resolve_failed",
-        "via": "morphe_api:arm64-v8a",
-        "seed_url": "https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-580-0-0-49-91-release/facebook-messenger-580-0-0-49-91-19-android-apk-download/",
-        "error": "HTTP 403: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-580-0-0-49-91-release/facebook-messenger-580-0-0-49-91-19-android-apk-download/"
-      },
       {
         "provider": "apkmirror",
         "version": "580.0.0.49.91",
@@ -114,7 +106,7 @@
         "org": "com-facebook-orca",
         "artifact_type": "apk",
         "exit_code": 0,
-        "error": ",`\\r\n120 | `)}}).toArray()}var oU={};XI(oU,{extract:()=>Oz});function qz(A){var Q;if(typeof A===\"string\")return{selector:A,value:\"textContent\"};return{selector:A.selector,value:(Q=A.value)!==null&&Q!==void 0?Q:\"textContent\"}}function Oz(A){let Q={};for(let B in A){let I=A[B],C=Array.isArray(I),{selector:E,value:g}=qz(C?I[0]:I),F=typeof g===\"function\"?g:typeof g===\"string\"?(J)=>this._make(J).prop(g):(J)=>this._make(J).extract(g);if(C)Q[B]=this._findBySelector(E,Number.POSITIVE_INFINITY).map((J,U)=>F(U,B,Q)).get();else{let J=this._findBySelector(E,1);Q[B]=J.length>0?F(J[0],B,Q):void 0}}return Q}class sC{constructor(A,Q,B){if(this.length=0,this.options=B,this._root=Q,A){for(let I=0;I<A.length;I++)this[I]=A[I];this.length=A.length}}}sC.prototype.cheerio=\"[cheerio object]\";sC.prototype.splice=Array.prototype.splice;sC.prototype[Symbol.iterator]=Array.prototype[Symbol.iterator];Object.assign(sC.prototype,KU,lU,sU,nU,aU,oU);function Y5(A,Q){return function B(I,C,E=!0){if(I==null)throw new Error(\"cheerio.load() expects a string\n\nerror: Could not find any suitable variant\n      at <anonymous> (/home/runner/.bun/install/global/node_modules/@nirewen/apkcombo-downloader/dist/cli.js:120:179906)"
+        "error": "nt\"};return{selector:A.selector,value:(Q=A.value)!==null&&Q!==void 0?Q:\"textContent\"}}function Oz(A){let Q={};for(let B in A){let I=A[B],C=Array.isArray(I),{selector:E,value:g}=qz(C?I[0]:I),F=typeof g===\"function\"?g:typeof g===\"string\"?(J)=>this._make(J).prop(g):(J)=>this._make(J).extract(g);if(C)Q[B]=this._findBySelector(E,Number.POSITIVE_INFINITY).map((J,U)=>F(U,B,Q)).get();else{let J=this._findBySelector(E,1);Q[B]=J.length>0?F(J[0],B,Q):void 0}}return Q}class sC{constructor(A,Q,B){if(this.length=0,this.options=B,this._root=Q,A){for(let I=0;I<A.length;I++)this[I]=A[I];this.length=A.length}}}sC.prototype.cheerio=\"[cheerio object]\";sC.prototype.splice=Array.prototype.splice;sC.prototype[Symbol.iterator]=Array.prototype[Symbol.iterator];Object.assign(sC.prototype,KU,lU,sU,nU,aU,oU);function Y5(A,Q){return function B(I,C,E=!0){if(I==null)throw new Error(\"cheerio.load() expects a string\n\nTypeError: undefined is not an object (evaluating 'J.split')\n      at <anonymous> (/home/runner/.bun/install/global/node_modules/@nirewen/apkcombo-downloader/dist/cli.js:120:180023)\n      at <anonymous> (/home/runner/.bun/install/global/node_modules/@nirewen/apkcombo-downloader/dist/cli.js:120:180004)"
       },
       {
         "provider": "apkcombo",
