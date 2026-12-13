@@ -13,7 +13,7 @@
       {
         "key": "cloneFacebookPackage",
         "title": "Facebook package to open",
-        "description": "Which Facebook app Messenger opens profiles and other links in. Leave com.facebook.katana for the regular app, or use a Facebook clone's ID, like com.facebook.katana.morphe. Sign-in and account sharing keep using the regular app.",
+        "description": "Which Facebook app Messenger opens profiles and other links in. Leave com.facebook.katana for the regular app, or put in a Facebook clone's ID. HushFacebook's clone is com.facebook.katana.hush unless you renamed it. Sign-in and account sharing keep using the regular app.",
         "required": true,
         "type": "kotlin.String",
         "default": "com.facebook.katana",
@@ -30,7 +30,7 @@
       }
     ],
     "name": "Clone install under another package name",
-    "description": "Which Facebook app Messenger opens profiles and other links in. Leave com.facebook.katana for the regular app, or use a Facebook clone's ID, like com.facebook.katana.morphe. Sign-in and account sharing keep using the regular app",
+    "description": "Which Facebook app Messenger opens profiles and other links in. Leave com.facebook.katana for the regular app, or put in a Facebook clone's ID. HushFacebook's clone is com.facebook.katana.hush unless you renamed it. Sign-in and account sharing keep using the regular app",
     "enabled": false
   },
   {
@@ -667,6 +667,12 @@
     "options": [],
     "name": "Show the 40-character code option",
     "description": "Bring back the 40-character recovery code row in Message storage. Starts off. Turn it on in HushMessenger settings > Controls",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Show turn off and delete for secure storage",
+    "description": "Bring back Turn off secure storage, and Delete secure storage once it's off, in Message storage. Messenger asks before either one changes anything. Starts off. Turn it on in HushMessenger settings > Controls",
     "enabled": true
   },
   {
