@@ -1,5 +1,5 @@
 {
-  "patch_tag": "v5.0.1",
+  "patch_tag": "v5.1.0",
   "recommended_version": "18.0.3.954559732-release-arm64-v8a",
   "compatible_versions": [
     "18.8.3.1022711984-release-arm64-v8a"
@@ -19,7 +19,7 @@
     "status": "failed",
     "stage": "apk_acquisition",
     "reason": "All automatic APK providers failed for the exact requested version.",
-    "updated_at": 1797153767
+    "updated_at": 1797211767
   },
   "apk_acquisition": {
     "status": "manual_required",
