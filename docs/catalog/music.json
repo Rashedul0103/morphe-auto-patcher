@@ -55,6 +55,12 @@
   },
   {
     "options": [],
+    "name": "Casting",
+    "description": "Adds an option to cast without ads to Cast devices, and to stream the audio to Sonos and other UPnP speakers on the same Wi-Fi network, from the Cast button",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Crossfade",
     "description": "Adds a true dual-player crossfade between consecutive tracks",
     "enabled": true
@@ -68,7 +74,7 @@
   {
     "options": [],
     "name": "Discord Rich Presence",
-    "description": "Adds an option to show the playing track on your Discord profile",
+    "description": "Adds an option to show the playing song or video on your Discord profile",
     "enabled": true
   },
   {
@@ -81,6 +87,12 @@
     "options": [],
     "name": "Downloads",
     "description": "Adds support to download songs, albums, and playlists using the in-app download button, either inside YouTube Music or with an external downloader app, and exports songs and videos saved by the app to the device",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Smart downloads",
+    "description": "Adds an option to automatically download the songs that are played often, and to remove them when they are no longer played",
     "enabled": true
   },
   {
@@ -121,6 +133,12 @@
   },
   {
     "options": [],
+    "name": "Shuffle only unplayed album tracks",
+    "description": "Adds an option to shuffle only the album tracks that have not played yet when shuffle is turned on during an album",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Remember shuffle state",
     "description": "Adds an option to remember the shuffle state when playing a new track or playlist",
     "enabled": true
@@ -129,12 +147,6 @@
     "options": [],
     "name": "Scrobbling",
     "description": "Adds options to add played tracks to Last.fm and ListenBrainz",
-    "enabled": true
-  },
-  {
-    "options": [],
-    "name": "Sonos Cast",
-    "description": "Adds an option to stream the audio to Sonos and other UPnP speakers on the same Wi-Fi network from the Cast button",
     "enabled": true
   },
   {
@@ -151,8 +163,8 @@
   },
   {
     "options": [],
-    "name": "Apple Music animated artwork",
-    "description": "Adds an option to show the animated album artwork of Apple Music in the player",
+    "name": "Animated artwork",
+    "description": "Adds options to show the animated artwork of Spotify (Canvas), Apple Music and Yandex Music (video shots) in the player, and to show the player action buttons with a glass style",
     "enabled": true
   },
   {
@@ -162,7 +174,7 @@
         "title": "App name",
         "description": "Custom app name.",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       },
@@ -171,7 +183,7 @@
         "title": "Custom icon",
         "description": "\n            Folder with images to use as a custom icon.\n            \n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - mipmap-mdpi\n- mipmap-hdpi\n- mipmap-xhdpi\n- mipmap-xxhdpi\n- mipmap-xxxhdpi\n            \n            Each of the folders must contain all of the following files:\n            morphe_adaptive_background_custom.png\nmorphe_adaptive_foreground_custom.png\n            \n            The image dimensions must be as follows:\n            - mipmap-mdpi: 108x108 px\n- mipmap-hdpi: 162x162 px\n- mipmap-xhdpi: 216x216 px\n- mipmap-xxhdpi: 324x324 px\n- mipmap-xxxhdpi: 432x432 px\n\n            Optionally, the path contains a 'drawable' folder with a monochrome icon file:\n            morphe_adaptive_monochrome_custom.xml\n\n            Optionally, the path contains a notification icon in one of the following formats:\n            - XML vector drawable placed in 'drawable':\n              morphe_notification_icon_custom.xml\n            - PNG raster images placed in the matching 'drawable-<dpi>' folders:\n              - drawable-mdpi/morphe_notification_icon_custom.png (24x24 px)\n- drawable-hdpi/morphe_notification_icon_custom.png (36x36 px)\n- drawable-xhdpi/morphe_notification_icon_custom.png (48x48 px)\n- drawable-xxhdpi/morphe_notification_icon_custom.png (72x72 px)\n- drawable-xxxhdpi/morphe_notification_icon_custom.png (96x96 px)\n        ",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       },
@@ -180,7 +192,7 @@
         "title": "App icon",
         "description": "\n            The app icon to use, including the notification icon.\n\n            'Automatic' uses the custom icon if one is provided, and otherwise 'Black'.\n            Select 'Original' to keep the icon of the unpatched app.\n\n            The icon can be changed later in the app settings, but only for the launcher.\n            Android Auto, the app list of the system settings and the apk file always show\n            the icon chosen here, and a mounted (root) installation can only change it by\n            patching again.\n        ",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": {
           "Automatic": null,
@@ -205,7 +217,7 @@
         "title": "Custom header logo",
         "description": "\n            Folder with images to use as a custom header logo.\n\n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - drawable-hdpi\n- drawable-xhdpi\n- drawable-xxhdpi\n- drawable-xxxhdpi\n\n            Each of the folders must contain the following file(s):\n            - morphe_header_custom_dark.png\n\n            Required dimensions:\n            - drawable-hdpi: 121x36 px\n- drawable-xhdpi: 160x48 px\n- drawable-xxhdpi: 240x72 px\n- drawable-xxxhdpi: 320x96 px\n        ",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       }
@@ -242,6 +254,12 @@
     "options": [],
     "name": "Glass menus",
     "description": "Adds an option to show the menus as frosted glass, with the content behind the menu blurred. This patch works on Android 12 and newer",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Gradient effects",
+    "description": "Adds options to disable gradient background effects in the player, Home tab, and playlist or album headers",
     "enabled": true
   },
   {
@@ -329,7 +347,7 @@
         "title": "Dark theme color",
         "description": "Can be a hex color (#RRGGBB) or a color resource reference. Setting a color of either theme applies both while patching and removes the in-app theme color settings.",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": "in-app",
         "values": {
           "Change in the app": "in-app",
@@ -370,6 +388,12 @@
     "options": [],
     "name": "Android Auto third-party apps",
     "description": "Allows third-party Android Auto apps, such as DriveDeck, Gearslip, AARE and Flywheel, to browse Home and Library. Any installed app can then browse YouTube Music",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Settings assistant",
+    "description": "Adds AI search to the settings search: describe what you want to do, and on-device Gemini Nano or a downloaded AI model finds the settings",
     "enabled": true
   },
   {
@@ -417,7 +441,7 @@
   {
     "options": [],
     "name": "Open other music player links",
-    "description": "Opens Spotify, Apple Music and Deezer song, album and artist links in YouTube Music. The links must be turned on in the \"Open by default\" settings of the app. Root installation is not supported",
+    "description": "Opens Spotify, Apple Music, Deezer and TIDAL song, album, artist and playlist links in YouTube Music. The links must be turned on in the \"Open by default\" settings of the app. Root installation is not supported",
     "enabled": false
   },
   {

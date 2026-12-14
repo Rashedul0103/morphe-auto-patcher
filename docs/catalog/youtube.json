@@ -97,6 +97,12 @@
   },
   {
     "options": [],
+    "name": "Discord Rich Presence",
+    "description": "Adds an option to show the playing song or video on your Discord profile",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Disable double tap actions",
     "description": "Adds an option to disable player double tap gestures",
     "enabled": true
@@ -181,6 +187,12 @@
   },
   {
     "options": [],
+    "name": "Playlist cleanup",
+    "description": "Adds an item to the menus of playlists and to the settings that removes many videos of a playlist at once",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Playlist button",
     "description": "Adds an option to display a button in the video player that opens the playlist panel",
     "enabled": true
@@ -224,7 +236,13 @@
   {
     "options": [],
     "name": "Seekbar",
-    "description": "Adds options to show old seekbar thumbnails, disable precise seeking when swiping up on the seekbar, slide to seek instead of playing at 2x speed when pressing and holding, tapping the player seekbar to seek, hiding the video player seekbar, enabling seeking in live streams, customizing the seekbar thumb with an image or GIF, moving the seekbar progress continuously, and expanding the live stream DVR duration",
+    "description": "Adds options to show old seekbar thumbnails, disable precise seeking when swiping up on the seekbar, slide to seek instead of playing at 2x speed when pressing and holding, tapping the player seekbar to seek, hiding the video player seekbar, enabling seeking in live streams, customizing the seekbar thumb with an image or GIF, expanding the live stream DVR duration, and scrubbing through feed video thumbnails to open a video at the selected time",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Sleep timer button",
+    "description": "Adds an option to display a button in the video player that opens the sleep timer",
     "enabled": true
   },
   {
@@ -235,8 +253,14 @@
   },
   {
     "options": [],
+    "name": "Video bookmarks",
+    "description": "Adds options to display buttons in the video player to bookmark times of videos and to show the saved bookmarks",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Force animations",
-    "description": "Adds an option to always turn on or off the app animations that YouTube can turn off, such as the player transitions",
+    "description": "Adds an option to always turn on or off the app animations that YouTube can turn off, such as the player transitions, to animate the floating menus, and to move the seekbar progress continuously while the video plays",
     "enabled": true
   },
   {
@@ -246,7 +270,7 @@
         "title": "App name",
         "description": "Custom app name.",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       },
@@ -255,7 +279,7 @@
         "title": "Custom icon",
         "description": "\n            Folder with images to use as a custom icon.\n            \n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - mipmap-mdpi\n- mipmap-hdpi\n- mipmap-xhdpi\n- mipmap-xxhdpi\n- mipmap-xxxhdpi\n            \n            Each of the folders must contain all of the following files:\n            morphe_adaptive_background_custom.png\nmorphe_adaptive_foreground_custom.png\n            \n            The image dimensions must be as follows:\n            - mipmap-mdpi: 108x108 px\n- mipmap-hdpi: 162x162 px\n- mipmap-xhdpi: 216x216 px\n- mipmap-xxhdpi: 324x324 px\n- mipmap-xxxhdpi: 432x432 px\n\n            Optionally, the path contains a 'drawable' folder with a monochrome icon file:\n            morphe_adaptive_monochrome_custom.xml\n\n            Optionally, the path contains a notification icon in one of the following formats:\n            - XML vector drawable placed in 'drawable':\n              morphe_notification_icon_custom.xml\n            - PNG raster images placed in the matching 'drawable-<dpi>' folders:\n              - drawable-mdpi/morphe_notification_icon_custom.png (24x24 px)\n- drawable-hdpi/morphe_notification_icon_custom.png (36x36 px)\n- drawable-xhdpi/morphe_notification_icon_custom.png (48x48 px)\n- drawable-xxhdpi/morphe_notification_icon_custom.png (72x72 px)\n- drawable-xxxhdpi/morphe_notification_icon_custom.png (96x96 px)\n        ",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       },
@@ -264,7 +288,7 @@
         "title": "App icon",
         "description": "\n            The app icon to use, including the notification icon.\n\n            'Automatic' uses the custom icon if one is provided, and otherwise 'Black'.\n            Select 'Original' to keep the icon of the unpatched app.\n\n            The icon can be changed later in the app settings, but only for the launcher.\n            Android Auto, the app list of the system settings and the apk file always show\n            the icon chosen here, and a mounted (root) installation can only change it by\n            patching again.\n        ",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": {
           "Automatic": null,
@@ -289,7 +313,7 @@
         "title": "Custom header logo",
         "description": "\n            Folder with images to use as a custom header logo.\n\n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - drawable-hdpi\n- drawable-xhdpi\n- drawable-xxhdpi\n- drawable-xxxhdpi\n\n            Each of the folders must contain the following file(s):\n            - morphe_header_custom_light.png\n- morphe_header_custom_dark.png\n\n            Required dimensions:\n            - drawable-hdpi: 194x72 px\n- drawable-xhdpi: 258x96 px\n- drawable-xxhdpi: 387x144 px\n- drawable-xxxhdpi: 512x192 px\n        ",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       }
@@ -311,7 +335,7 @@
         "title": "Hide Search app shortcut",
         "description": "Permanently hides the shortcut to open Search when long pressing the app icon in your launcher.",
         "required": false,
-        "type": "boolean (Kotlin reflection is not available)",
+        "type": "kotlin.Boolean",
         "default": false,
         "values": null
       },
@@ -320,7 +344,7 @@
         "title": "Hide Subscriptions app shortcut",
         "description": "Permanently hides the shortcut to open Subscriptions when long pressing the app icon in your launcher.",
         "required": false,
-        "type": "boolean (Kotlin reflection is not available)",
+        "type": "kotlin.Boolean",
         "default": false,
         "values": null
       }
@@ -362,13 +386,19 @@
   {
     "options": [],
     "name": "Disable auto feed refresh",
-    "description": "Adds options to stop the Home and Subscriptions feeds from refreshing automatically after they become outdated, to keep the watch history when a Short opened from it is closed (YouTube 21.30 and newer), and to stop the Home feed from refreshing when the Home button is tapped",
+    "description": "Adds options to stop the Home and Subscriptions feeds from refreshing automatically after they become outdated, and to stop the Home feed from refreshing when the Home button is tapped",
     "enabled": true
   },
   {
     "options": [],
     "name": "Feed view count",
     "description": "Adds the view count to the bottom left of the thumbnails of feed videos",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Glass thumbnail badges",
+    "description": "Adds an option to draw the badges on the thumbnails of feed videos as frosted glass",
     "enabled": true
   },
   {
@@ -398,7 +428,7 @@
   {
     "options": [],
     "name": "Ambient mode",
-    "description": "Adds Enhanced Ambient mode and options to force Ambient mode on, bypass its power saving restrictions, and disable it entirely or in fullscreen",
+    "description": "Adds Enhanced Ambient mode, Shorts ambient mode, ambient colors for the home page and channel pages, and options to force Ambient mode on, bypass its power saving restrictions, and disable it entirely or in fullscreen",
     "enabled": true
   },
   {
@@ -474,7 +504,7 @@
         "title": "Hide Shorts app shortcut",
         "description": "Permanently hides the shortcut to open Shorts when long pressing the app icon in your launcher.",
         "required": false,
-        "type": "boolean (Kotlin reflection is not available)",
+        "type": "kotlin.Boolean",
         "default": false,
         "values": null
       },
@@ -483,7 +513,7 @@
         "title": "Hide Shorts widget",
         "description": "Permanently hides the launcher widget Shorts button.",
         "required": false,
-        "type": "boolean (Kotlin reflection is not available)",
+        "type": "kotlin.Boolean",
         "default": false,
         "values": null
       }
@@ -595,7 +625,7 @@
         "title": "Custom icons",
         "description": "\n    Zip file with icons to use as the 'Custom' icon style.\n\n    Each icon is named after the icon it replaces, such as 'morphe_yt_copy.xml'.\n    An icon is a vector drawable (.xml), or a white square PNG image (.png, 96x96 pixels is recommended).\n    Icons missing from the file keep the 'Automatic' style.\n",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       }
@@ -671,7 +701,7 @@
         "title": "Custom icons",
         "description": "\n    Zip file with icons to use as the 'Custom' icon style.\n\n    Each icon is named after the icon it replaces, such as 'morphe_shorts_heart.xml'.\n    An icon is a vector drawable (.xml), or a white square PNG image (.png, 96x96 pixels is recommended).\n    Icons missing from the file keep the 'Automatic' style.\n",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": null,
         "values": null
       }
@@ -729,7 +759,7 @@
         "title": "Dark theme color",
         "description": "Can be a hex color (#RRGGBB) or a color resource reference. Setting a color of either theme applies both while patching and removes the in-app theme color settings.",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": "in-app",
         "values": {
           "Change in the app": "in-app",
@@ -754,7 +784,7 @@
         "title": "Light theme color",
         "description": "Can be a hex color (#RRGGBB) or a color resource reference. Setting a color of either theme applies both while patching and removes the in-app theme color settings.",
         "required": false,
-        "type": "java.lang.String (Kotlin reflection is not available)",
+        "type": "kotlin.String",
         "default": "in-app",
         "values": {
           "Change in the app": "in-app",
@@ -797,8 +827,20 @@
   },
   {
     "options": [],
+    "name": "Settings assistant",
+    "description": "Adds AI search to the settings search: describe what you want to do, and on-device Gemini Nano or a downloaded AI model finds the settings",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Remove background playback restrictions",
     "description": "Removes restrictions on background playback, including playing kids videos in the background",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Daily video limit",
+    "description": "Adds an option to hide the Home and Subscriptions feeds once a number of videos is watched in a day",
     "enabled": true
   },
   {
@@ -844,15 +886,31 @@
     "enabled": true
   },
   {
-    "options": [],
+    "options": [
+      {
+        "key": "declareAsGame",
+        "title": "Declare as a game",
+        "description": "Declares YouTube a game instead of a video app. Use this if Android Auto does not list YouTube in your car, because more cars list parked games than parked video apps. YouTube still opens only while parked. Your phone may also treat YouTube as a game, such as in its game booster.",
+        "required": false,
+        "type": "kotlin.Boolean",
+        "default": false,
+        "values": null
+      }
+    ],
     "name": "Android Auto parked app mode",
-    "description": "Declares YouTube a parked video app, so Android Auto (early access only) and DriveDeck (available now) list it on the car screen by themselves. Android Auto still needs Unknown sources in its developer settings for a patched app",
+    "description": "Declares YouTube a game instead of a video app. Use this if Android Auto does not list YouTube in your car, because more cars list parked games than parked video apps. YouTube still opens only while parked. Your phone may also treat YouTube as a game, such as in its game booster",
     "enabled": true
   },
   {
     "options": [],
     "name": "PoToken provider",
     "description": "Adds option to get PoToken using an external PoToken minter app",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Disable post history",
+    "description": "Adds an option to stop community posts you open or scroll past from being added to your YouTube history",
     "enabled": true
   },
   {
