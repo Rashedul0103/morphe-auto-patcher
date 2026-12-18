@@ -22,7 +22,7 @@
     "status": "failed",
     "stage": "apk_acquisition",
     "reason": "All automatic APK providers failed for the exact requested version.",
-    "updated_at": 1797579160
+    "updated_at": 1797604298
   },
   "apk_acquisition": {
     "status": "manual_required",
