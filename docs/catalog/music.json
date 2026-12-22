@@ -43,6 +43,12 @@
   },
   {
     "options": [],
+    "name": "Ask Music",
+    "description": "Adds a button to the toolbar that opens a chat with an AI of your choice, which finds songs, makes playlists and explains lyrics",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Disable audio ducking",
     "description": "Adds an option to keep the volume unchanged when another app plays a short sound, such as a notification",
     "enabled": true
@@ -157,6 +163,12 @@
   },
   {
     "options": [],
+    "name": "Save start time",
+    "description": "Adds an option to set a custom start time for each song, which is used whenever the song plays again",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Disable swipe to change track",
     "description": "Adds options to disable changing the track by swiping left or right on the player or the miniplayer",
     "enabled": true
@@ -164,7 +176,13 @@
   {
     "options": [],
     "name": "Animated artwork",
-    "description": "Adds options to show the animated artwork of Spotify (Canvas), Apple Music and Yandex Music (video shots) in the player, and to show the player action buttons with a glass style",
+    "description": "Adds options to show the animated artwork of Spotify (Canvas), Apple Music and Yandex Music (video shots) in the player, to show the player action buttons with a glass style, and to show the album art of the player with square corners",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Apple Music player",
+    "description": "Adds an option to show song artwork edge to edge at the top of the player, like the Apple Music player",
     "enabled": true
   },
   {
@@ -215,7 +233,7 @@
       {
         "key": "custom",
         "title": "Custom header logo",
-        "description": "\n            Folder with images to use as a custom header logo.\n\n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - drawable-hdpi\n- drawable-xhdpi\n- drawable-xxhdpi\n- drawable-xxxhdpi\n\n            Each of the folders must contain the following file(s):\n            - morphe_header_custom_dark.png\n\n            Required dimensions:\n            - drawable-hdpi: 121x36 px\n- drawable-xhdpi: 160x48 px\n- drawable-xxhdpi: 240x72 px\n- drawable-xxxhdpi: 320x96 px\n        ",
+        "description": "\n            Folder with images to use as a custom header logo.\n\n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - drawable-hdpi\n- drawable-xhdpi\n- drawable-xxhdpi\n- drawable-xxxhdpi\n\n            Each of the folders must contain the following file(s):\n            - morphe_header_custom_dark.png\n\n            Required dimensions:\n            - drawable-hdpi: 194x72 px\n- drawable-xhdpi: 258x96 px\n- drawable-xxhdpi: 387x144 px\n- drawable-xxxhdpi: 516x192 px\n        ",
         "required": false,
         "type": "kotlin.String",
         "default": null,
@@ -289,7 +307,7 @@
   {
     "options": [],
     "name": "Change miniplayer color",
-    "description": "Adds an option to change the miniplayer background color to match the fullscreen player",
+    "description": "Adds options to change the miniplayer background color to match the fullscreen player or to a custom color",
     "enabled": true
   },
   {
@@ -374,8 +392,20 @@
   },
   {
     "options": [],
+    "name": "Player view count",
+    "description": "Adds an option to show the view count of the song or video before the like button of the player",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Play album songs",
     "description": "Adds an option to play the songs of albums instead of their music videos",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Gemini support for Android Auto",
+    "description": "Adds support for Gemini voice requests in Android Auto, such as \"Hey Google, play ... on Morphe Music\"",
     "enabled": true
   },
   {
@@ -446,6 +476,12 @@
   },
   {
     "options": [],
+    "name": "Share links of other music services",
+    "description": "Adds a button to the system share sheet of songs that copies the Spotify, Apple Music, Deezer or TIDAL link of the song. The title and artist are sent to Apple Music or Deezer to find their link, and to ListenBrainz to find the Spotify link",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "PoToken provider",
     "description": "Adds option to get PoToken using an external PoToken minter app",
     "enabled": true
@@ -482,6 +518,12 @@
   },
   {
     "options": [],
+    "name": "Manual song replacement",
+    "description": "Adds an option to replace songs of playlists with another song or video, using a YouTube or YouTube Music link",
+    "enabled": false
+  },
+  {
+    "options": [],
     "name": "Spoof video streams",
     "description": "Adds options to spoof the client video streams to fix playback",
     "enabled": true
@@ -514,7 +556,7 @@
     "options": [],
     "name": "Smart loudness control",
     "description": "Adds an option to change the loudness target of loudness normalization from the player menu, and to raise the volume of quiet tracks",
-    "enabled": false
+    "enabled": true
   },
   {
     "options": [],

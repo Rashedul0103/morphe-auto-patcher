@@ -86,7 +86,7 @@
   {
     "options": [],
     "name": "Copy video link",
-    "description": "Adds options to display buttons in the video player to copy video links",
+    "description": "Adds options to display buttons in the video player to copy video links, and an item to the menu of the Shorts player",
     "enabled": true
   },
   {
@@ -135,6 +135,12 @@
     "options": [],
     "name": "Hold gesture",
     "description": "Adds options to change the playback speed, to keep it and to run actions by dragging after tapping and holding the video player",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Keyboard shortcuts",
+    "description": "Adds options to control the player from a hardware keyboard, using the same keys the website does",
     "enabled": true
   },
   {
@@ -200,7 +206,7 @@
   {
     "options": [],
     "name": "Playlist search",
-    "description": "Adds a button to playlist pages to search the videos of that playlist",
+    "description": "Adds a button to playlist pages to search the videos of that playlist, and a search field to the Save to playlist menu to find a playlist by its name",
     "enabled": true
   },
   {
@@ -260,7 +266,7 @@
   {
     "options": [],
     "name": "Force animations",
-    "description": "Adds an option to always turn on or off the app animations that YouTube can turn off, such as the player transitions, to animate the floating menus, and to move the seekbar progress continuously while the video plays",
+    "description": "Adds an option to always turn on or off the app animations that YouTube can turn off, such as the player transitions, to animate the floating menus and the cursor of the search bar, and to move the seekbar progress continuously while the video plays",
     "enabled": true
   },
   {
@@ -311,7 +317,7 @@
       {
         "key": "custom",
         "title": "Custom header logo",
-        "description": "\n            Folder with images to use as a custom header logo.\n\n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - drawable-hdpi\n- drawable-xhdpi\n- drawable-xxhdpi\n- drawable-xxxhdpi\n\n            Each of the folders must contain the following file(s):\n            - morphe_header_custom_light.png\n- morphe_header_custom_dark.png\n\n            Required dimensions:\n            - drawable-hdpi: 194x72 px\n- drawable-xhdpi: 258x96 px\n- drawable-xxhdpi: 387x144 px\n- drawable-xxxhdpi: 512x192 px\n        ",
+        "description": "\n            Folder with images to use as a custom header logo.\n\n            The folder must contain one or more of the following folders, depending on the DPI of the device:\n            - drawable-hdpi\n- drawable-xhdpi\n- drawable-xxhdpi\n- drawable-xxxhdpi\n\n            Each of the folders must contain the following file(s):\n            - morphe_header_custom_light.png\n- morphe_header_custom_dark.png\n\n            Required dimensions:\n            - drawable-hdpi: 194x72 px\n- drawable-xhdpi: 258x96 px\n- drawable-xxhdpi: 387x144 px\n- drawable-xxxhdpi: 516x192 px\n        ",
         "required": false,
         "type": "kotlin.String",
         "default": null,
@@ -355,6 +361,12 @@
   },
   {
     "options": [],
+    "name": "Glass player control buttons",
+    "description": "Adds an option to draw the background of the player control buttons, of the video time, of the fullscreen quick actions and of the SponsorBlock skip buttons as frosted glass",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Hide player overlay buttons",
     "description": "Adds options to hide the player Cast, Autoplay, Captions, Previous & Next buttons, and to hide or change the opacity of the player control buttons background",
     "enabled": true
@@ -362,7 +374,7 @@
   {
     "options": [],
     "name": "Captions",
-    "description": "Adds options to disable captions from being automatically enabled, select a preferred and a secondary caption language, add more auto-translate languages, show captions in stable blocks and in picture-in-picture, and copy the transcript. Stable blocks and bilingual captions work with YouTube 21.15 and newer, on Android 10 and newer",
+    "description": "Adds options to disable captions from being automatically enabled, select a preferred and a secondary caption language, add more auto-translate languages, show captions in stable blocks and in picture-in-picture, and copy or search the transcript. Stable blocks and bilingual captions work with YouTube 21.15 and newer, on Android 10 and newer",
     "enabled": true
   },
   {
@@ -386,7 +398,7 @@
   {
     "options": [],
     "name": "Disable auto feed refresh",
-    "description": "Adds options to stop the Home and Subscriptions feeds from refreshing automatically after they become outdated, and to stop the Home feed from refreshing when the Home button is tapped",
+    "description": "Adds options to stop the Home and Subscriptions feeds and the playlists from refreshing automatically after they become outdated, and to stop the Home feed from refreshing when the Home button is tapped",
     "enabled": true
   },
   {
@@ -459,6 +471,12 @@
     "options": [],
     "name": "Hide info cards",
     "description": "Adds an option to hide info cards that creators add in the video player",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Hide music playlists",
+    "description": "Adds an option to hide music playlists from the Save to playlist menu. Music playlists are selected in the settings or marked with the menu of a playlist page, or have one of a list of words in their name",
     "enabled": true
   },
   {
@@ -660,6 +678,12 @@
   },
   {
     "options": [],
+    "name": "Restore home feed",
+    "description": "Adds an option to show an undo button after the Home feed is refreshed, which brings back the feed the refresh replaced",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Return YouTube Dislike",
     "description": "Adds an option to show the dislike count of videos with Return YouTube Dislike, and the like count and like ratio on the thumbnails of feed videos",
     "enabled": true
@@ -685,7 +709,7 @@
   {
     "options": [],
     "name": "Shorts action buttons",
-    "description": "Adds Clear Screen and Download buttons to the Shorts player. The Clear Screen button works with YouTube 21.20 and newer",
+    "description": "Adds Clear Screen and Download buttons and the view count to the Shorts player. The Clear Screen button works with YouTube 21.20 and newer",
     "enabled": true
   },
   {
