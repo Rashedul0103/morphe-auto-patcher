@@ -671,12 +671,6 @@
   },
   {
     "options": [],
-    "name": "Show turn off and delete for secure storage",
-    "description": "Bring back Turn off secure storage, and Delete secure storage once it's off, in Message storage. Messenger asks before either one changes anything. Starts off. Turn it on in HushMessenger settings > Controls",
-    "enabled": true
-  },
-  {
-    "options": [],
     "name": "Hide read receipts",
     "description": "Opening a chat no longer tells people you read their message, and the chat stays unread on this phone. Marking it read yourself, replying in it or reacting to a message marks it read and shows Seen, like Messenger does. Group chats aren't tested. Hide Delivered, under it, also holds back the Delivered tick in ordinary chats. Messenger's own Read receipts setting under Privacy & safety marks chats read without showing Seen. Starts off. Turn it on in HushMessenger settings > Controls",
     "enabled": true
