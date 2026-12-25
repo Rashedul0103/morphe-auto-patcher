@@ -1,6 +1,34 @@
 [
   {
-    "options": [],
+    "options": [
+      {
+        "key": "cloneAppName",
+        "title": "App name",
+        "description": "The name shown under the copy's home screen icon. Up to 40 characters, starting with a letter or number.",
+        "required": true,
+        "type": "kotlin.String",
+        "default": "Messenger Clone",
+        "values": {}
+      },
+      {
+        "key": "cloneFacebookPackage",
+        "title": "Facebook package to open",
+        "description": "Which Facebook app Messenger opens profiles and other links in. Leave com.facebook.katana for the regular app, or put in a Facebook clone's ID. HushFacebook's clone is com.facebook.katana.hush unless you renamed it. Sign-in and account sharing keep using the regular app.",
+        "required": true,
+        "type": "kotlin.String",
+        "default": "com.facebook.katana",
+        "values": {}
+      },
+      {
+        "key": "packageName",
+        "title": "Package name",
+        "description": "The copy's unique app ID, like com.facebook.orca.hush. Use words joined by dots, each starting with a letter. It can't match Messenger or another Meta app.",
+        "required": true,
+        "type": "kotlin.String",
+        "default": "com.facebook.orca.hush",
+        "values": {}
+      }
+    ],
     "name": "Clone install under another package name",
     "description": "Which Facebook app Messenger opens profiles and other links in. Leave com.facebook.katana for the regular app, or put in a Facebook clone's ID. HushFacebook's clone is com.facebook.katana.hush unless you renamed it. Sign-in and account sharing keep using the regular app",
     "enabled": false
@@ -840,19 +868,70 @@
     "enabled": true
   },
   {
-    "options": [],
+    "options": [
+      {
+        "key": "iconStyle",
+        "title": "Icon style",
+        "description": "White on black draws Messenger's logo in white on a black icon. Black on white draws it in black on a white one.",
+        "required": true,
+        "type": "kotlin.String",
+        "default": "white-on-black",
+        "values": {
+          "Black on white": "black-on-white",
+          "White on black": "white-on-black"
+        }
+      }
+    ],
     "name": "Custom launcher icon",
     "description": "White on black draws Messenger's logo in white on a black icon. Black on white draws it in black on a white one",
     "enabled": false
   },
   {
-    "options": [],
+    "options": [
+      {
+        "key": "soundFile",
+        "title": "Sound file",
+        "description": "Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+        "required": false,
+        "type": "kotlin.String",
+        "default": null,
+        "values": {}
+      }
+    ],
     "name": "Custom new-message sound",
     "description": "Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound",
     "enabled": false
   },
   {
-    "options": [],
+    "options": [
+      {
+        "key": "inAppSoundFile",
+        "title": "In-app message sound",
+        "description": "Plays for a new message while Messenger is open. Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+        "required": false,
+        "type": "kotlin.String",
+        "default": null,
+        "values": {}
+      },
+      {
+        "key": "sendSoundFile",
+        "title": "Send sound",
+        "description": "Plays as you send a message. Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+        "required": false,
+        "type": "kotlin.String",
+        "default": null,
+        "values": {}
+      },
+      {
+        "key": "sentSoundFile",
+        "title": "Sent sound",
+        "description": "Plays once a message you sent has gone through. Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+        "required": false,
+        "type": "kotlin.String",
+        "default": null,
+        "values": {}
+      }
+    ],
     "name": "Custom chat sounds",
     "description": "Plays for a new message while Messenger is open. Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound",
     "enabled": false
@@ -864,7 +943,17 @@
     "enabled": false
   },
   {
-    "options": [],
+    "options": [
+      {
+        "key": "versionCode",
+        "title": "Version number",
+        "description": "A whole number up to 2147483647, no lower than the Messenger you're patching. Pick one higher than Messenger's version in the Play Store, or it will keep offering updates. The default is the highest Android allows.",
+        "required": true,
+        "type": "kotlin.Int",
+        "default": 2147483647,
+        "values": {}
+      }
+    ],
     "name": "Spoof package version",
     "description": "A whole number up to 2147483647, no lower than the Messenger you're patching. Pick one higher than Messenger's version in the Play Store, or it will keep offering updates. The default is the highest Android allows",
     "enabled": false
