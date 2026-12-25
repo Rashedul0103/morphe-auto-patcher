@@ -458,7 +458,7 @@
   },
   {
     "options": [],
-    "name": "GmsCore support",
+    "name": "MicroG support",
     "description": "Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services",
     "enabled": true
   },
@@ -478,12 +478,6 @@
     "options": [],
     "name": "Share links of other music services",
     "description": "Adds a button to the system share sheet of songs that copies the Spotify, Apple Music, Deezer or TIDAL link of the song. The title and artist are sent to Apple Music or Deezer to find their link, and to ListenBrainz to find the Spotify link",
-    "enabled": true
-  },
-  {
-    "options": [],
-    "name": "PoToken provider",
-    "description": "Adds option to get PoToken using an external PoToken minter app",
     "enabled": true
   },
   {
@@ -555,8 +549,8 @@
   {
     "options": [],
     "name": "Smart loudness control",
-    "description": "Adds an option to change the loudness target of loudness normalization from the player menu, and to raise the volume of quiet tracks",
-    "enabled": true
+    "description": "Adds an option to change the loudness target of loudness normalization from the player menu, to raise the volume of quiet tracks, and to change the sound with an equalizer, effects and 8D audio",
+    "enabled": false
   },
   {
     "options": [],

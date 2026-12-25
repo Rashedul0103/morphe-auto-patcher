@@ -1,5 +1,5 @@
 {
-  "patch_tag": "v2.7.0",
+  "patch_tag": "v2.8.0",
   "recommended_version": "9.35.54",
   "compatible_versions": [
     "9.35.54",
@@ -20,7 +20,7 @@
     "status": "failed",
     "stage": "apk_acquisition",
     "reason": "All automatic APK providers failed for the exact requested version.",
-    "updated_at": 1798197338
+    "updated_at": 1798222018
   },
   "apk_acquisition": {
     "status": "manual_required",

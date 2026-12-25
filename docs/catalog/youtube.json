@@ -188,7 +188,7 @@
   {
     "options": [],
     "name": "Playlist improvements",
-    "description": "Adds options to widen playlist drag handles, reorder videos by long press, hide removal confirmations, and restore the old button that opens the playlist below the player",
+    "description": "Adds options to widen playlist drag handles, reorder videos by long press, hide removal confirmations, keep the position of the playlist panel, and restore the old button that opens the playlist below the player",
     "enabled": true
   },
   {
@@ -362,7 +362,7 @@
   {
     "options": [],
     "name": "Glass player control buttons",
-    "description": "Adds an option to draw the background of the player control buttons, of the video time, of the fullscreen quick actions and of the SponsorBlock skip buttons as frosted glass",
+    "description": "Adds an option to draw the background of the player control buttons, of the video time, of the fullscreen quick actions, of the SponsorBlock skip buttons and of the swipe controls overlay as frosted glass",
     "enabled": true
   },
   {
@@ -427,6 +427,12 @@
   },
   {
     "options": [],
+    "name": "Restore old YouTube font",
+    "description": "Adds an option to use the previous YouTube font instead of the new YouTube Marquee font. This patch works with YouTube 21.32 and newer",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Change form factor",
     "description": "Adds options to change the UI appearance to a phone, tablet, or automotive device, and to use the automotive layout and auto-hide the navigation bar on a car display",
     "enabled": true
@@ -440,7 +446,7 @@
   {
     "options": [],
     "name": "Ambient mode",
-    "description": "Adds Enhanced Ambient mode, Shorts ambient mode, ambient colors for the home page and channel pages, and options to force Ambient mode on, bypass its power saving restrictions, and disable it entirely or in fullscreen",
+    "description": "Adds Enhanced Ambient mode, Shorts ambient mode, ambient colors for the home page, channel pages and the watch page, and options to force Ambient mode on, bypass its power saving restrictions, and disable it entirely or in fullscreen",
     "enabled": true
   },
   {
@@ -550,6 +556,12 @@
     "options": [],
     "name": "Hide timestamp",
     "description": "Adds an option to hide the timestamp in the bottom left of the video player",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Liquid glass",
+    "description": "Adds an option to draw the glass navigation bar, glass miniplayer, glass menus, glass thumbnail badges and the player and miniplayer buttons as liquid glass. Before Android 13 a simpler glass is drawn",
     "enabled": true
   },
   {
@@ -731,7 +743,7 @@
       }
     ],
     "name": "Shorts icon style",
-    "description": "Adds an option to change the style of the Shorts action button icons.",
+    "description": "Adds options to change the style of the Shorts action button icons and to fill the liked heart with a picked photo.",
     "enabled": true
   },
   {
@@ -751,6 +763,12 @@
     "name": "Open Shorts in regular player",
     "description": "Adds options to open Shorts in the regular video player",
     "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Shorts seekbar position",
+    "description": "Adds options to move the seekbar of the Shorts player up and change its side margins",
+    "enabled": false
   },
   {
     "options": [],
@@ -881,7 +899,7 @@
   },
   {
     "options": [],
-    "name": "GmsCore support",
+    "name": "MicroG support",
     "description": "Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services",
     "enabled": true
   },
@@ -923,12 +941,6 @@
     ],
     "name": "Android Auto parked app mode",
     "description": "Declares YouTube a game instead of a video app. Use this if Android Auto does not list YouTube in your car, because more cars list parked games than parked video apps. YouTube still opens only while parked. Your phone may also treat YouTube as a game, such as in its game booster",
-    "enabled": true
-  },
-  {
-    "options": [],
-    "name": "PoToken provider",
-    "description": "Adds option to get PoToken using an external PoToken minter app",
     "enabled": true
   },
   {
