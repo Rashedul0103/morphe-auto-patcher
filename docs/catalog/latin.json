@@ -1,12 +1,6 @@
 [
   {
     "options": [],
-    "name": "Dictionaries & Predictions",
-    "description": "\u53ef\u9078\u64c7\u5b57\u5178\u3001\u9810\u6e2c\u53ca\u8f38\u5165\u4fee\u6b63\u7684\u8cc7\u6e90\u7248\u672c",
-    "enabled": true
-  },
-  {
-    "options": [],
     "name": "Emoji Kitchen Browse",
     "description": "\u555f\u7528\u8868\u60c5\u7b26\u865f\u5eda\u623f\u53f3\u5074\u5c55\u958b\u700f\u89bd\u6309\u9215",
     "enabled": true
@@ -21,6 +15,12 @@
     "options": [],
     "name": "Keypress Vibration Intensity Control",
     "description": "\u5c07\u6309\u9375\u9707\u52d5\u7531\u6301\u7e8c\u6642\u9593\u6539\u70ba\u529b\u5ea6\u63a7\u5236\u3002",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Dictionaries & Predictions",
+    "description": "\u53ef\u9078\u64c7\u5b57\u5178\u3001\u9810\u6e2c\u53ca\u8f38\u5165\u4fee\u6b63\u7684\u8cc7\u6e90\u7248\u672c",
     "enabled": true
   },
   {
@@ -158,7 +158,7 @@
   {
     "options": [],
     "name": "Custom Symbols",
-    "description": "\u65b0\u589e\u7368\u7acb\u7684\u7279\u6b8a\u7b26\u865f\u5206\u9801\uff0c\u9577\u6309\u9017\u865f->\u611b\u5fc3",
+    "description": "\u5f9e\u5de5\u5177\u5217\u958b\u555f\u81ea\u8a02\u7b26\u865f\u9762\u677f\uff0c\u7ba1\u7406\u7fa4\u7d44\u3001\u6536\u85cf\u8207\u6700\u8fd1\u4f7f\u7528\u7684\u7b26\u865f\u3002",
     "enabled": true
   },
   {
