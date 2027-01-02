@@ -163,6 +163,12 @@
   },
   {
     "options": [],
+    "name": "Spectrogram",
+    "description": "Adds an option to show a live spectrogram of the song from the player menu or a button in the player",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Save start time",
     "description": "Adds an option to set a custom start time for each song, which is used whenever the song plays again",
     "enabled": true
@@ -264,6 +270,12 @@
   },
   {
     "options": [],
+    "name": "Translate comments",
+    "description": "Adds an option to automatically translate comments",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Custom font",
     "description": "Adds an option to show the app with the device system font or a custom TTF or OTF font file instead of YouTube Sans",
     "enabled": true
@@ -271,7 +283,7 @@
   {
     "options": [],
     "name": "Glass menus",
-    "description": "Adds an option to show the menus as frosted glass, with the content behind the menu blurred. This patch works on Android 12 and newer",
+    "description": "Adds an option to show the menus as glass, with the content behind the menu blurred. This patch works on Android 12 and newer",
     "enabled": true
   },
   {
@@ -296,6 +308,12 @@
     "options": [],
     "name": "Settings menu filter",
     "description": "Adds an option to hide items on the standard YouTube Music settings screen by their visible name",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Liquid glass",
+    "description": "Adds an option to draw the glass navigation bar and the glass miniplayer as liquid glass, or to turn off the glass everywhere. Before Android 13 a simpler glass is drawn",
     "enabled": true
   },
   {
@@ -326,6 +344,12 @@
     "options": [],
     "name": "Miniplayer previous and next buttons",
     "description": "Adds options to show previous and next track buttons in the miniplayer",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Miniplayer top progress bar",
+    "description": "Adds an option to show the miniplayer progress bar when the miniplayer is at the top of the screen",
     "enabled": true
   },
   {
@@ -388,6 +412,12 @@
     ],
     "name": "Theme",
     "description": "Can be a hex color (#RRGGBB) or a color resource reference. Setting a color of either theme applies both while patching and removes the in-app theme color settings",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Show upload date",
+    "description": "Adds an option to show the upload date of songs and videos under the artist, in the player and in the song menu",
     "enabled": true
   },
   {
@@ -538,6 +568,12 @@
     "options": [],
     "name": "Force original audio",
     "description": "Adds an option to always use the original audio track",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Ignore audio focus",
+    "description": "Adds an option to play at the same time as other apps that play or record sound",
     "enabled": true
   },
   {

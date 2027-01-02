@@ -80,7 +80,7 @@
   {
     "options": [],
     "name": "Copy text",
-    "description": "Adds options to copy the video title and comments, and to select text of video descriptions and posts, by tapping and holding them",
+    "description": "Adds options to copy the video title, comments and posts, and to select text of video descriptions and posts, by tapping and holding them",
     "enabled": true
   },
   {
@@ -127,6 +127,12 @@
   },
   {
     "options": [],
+    "name": "Customize feed video menu order",
+    "description": "Adds a setting to change the order of the items in the menu of a video in the feed",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Disable haptic feedback",
     "description": "Adds an option to disable haptic feedback in the player for various actions",
     "enabled": true
@@ -141,6 +147,12 @@
     "options": [],
     "name": "Keyboard shortcuts",
     "description": "Adds options to control the player from a hardware keyboard, using the same keys the website does",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Live stream calendar",
+    "description": "Adds an option to add an upcoming live stream to the calendar of the device when 'Notify me' is tapped, and to remove it when the reminder is turned off",
     "enabled": true
   },
   {
@@ -165,6 +177,12 @@
     "options": [],
     "name": "On-the-go player",
     "description": "Adds an option to open a panel with large playback controls from the On-the-go item of the video player menu. While the panel is open, the lock screen media controls have seek buttons",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Open channel from feed menu",
+    "description": "Adds an Open channel item to the menu of a video in the feed",
     "enabled": true
   },
   {
@@ -212,7 +230,7 @@
   {
     "options": [],
     "name": "Open post images in fullscreen",
-    "description": "Adds an option to open the images of posts in fullscreen with one tap, instead of the posts feed",
+    "description": "Adds options to open the images of posts in fullscreen, to show the full text of the posts of community shelves, and to disable opening the community by tapping these posts",
     "enabled": true
   },
   {
@@ -331,7 +349,7 @@
   {
     "options": [],
     "name": "Hide video action buttons",
-    "description": "Adds options to hide video action buttons in fullscreen and portrait modes",
+    "description": "Adds options to customize portrait action buttons and hide buttons in portrait and fullscreen modes",
     "enabled": true
   },
   {
@@ -362,7 +380,7 @@
   {
     "options": [],
     "name": "Glass player control buttons",
-    "description": "Adds an option to draw the background of the player control buttons, of the video time, of the fullscreen quick actions, of the SponsorBlock skip buttons and of the swipe controls overlay as frosted glass",
+    "description": "Adds an option to draw the background of the player control buttons, of the video time, of the fullscreen quick actions, of the SponsorBlock skip buttons and of the swipe controls overlay, and the heatmap shown while seeking, as glass",
     "enabled": true
   },
   {
@@ -375,6 +393,12 @@
     "options": [],
     "name": "Captions",
     "description": "Adds options to disable captions from being automatically enabled, select a preferred and a secondary caption language, add more auto-translate languages, show captions in stable blocks and in picture-in-picture, and copy or search the transcript. Stable blocks and bilingual captions work with YouTube 21.15 and newer, on Android 10 and newer",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Translate comments",
+    "description": "Adds an option to automatically translate comments",
     "enabled": true
   },
   {
@@ -410,7 +434,13 @@
   {
     "options": [],
     "name": "Glass thumbnail badges",
-    "description": "Adds an option to draw the badges on the thumbnails of feed videos as frosted glass",
+    "description": "Adds an option to draw the badges on the thumbnails of feed videos as glass",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Shorts duration",
+    "description": "Adds an option to show the duration of Shorts on their thumbnails in the feeds",
     "enabled": true
   },
   {
@@ -440,7 +470,7 @@
   {
     "options": [],
     "name": "Glass menus",
-    "description": "Adds an option to show the menus as frosted glass, with the content behind the menu blurred. This patch works on Android 12 and newer",
+    "description": "Adds an option to show the menus as glass, with the content behind the menu blurred. This patch works on Android 12 and newer",
     "enabled": true
   },
   {
@@ -561,7 +591,7 @@
   {
     "options": [],
     "name": "Liquid glass",
-    "description": "Adds an option to draw the glass navigation bar, glass miniplayer, glass menus, glass thumbnail badges and the player and miniplayer buttons as liquid glass. Before Android 13 a simpler glass is drawn",
+    "description": "Adds an option to draw the glass navigation bar, glass miniplayer, glass hidden miniplayer tab, glass menus, glass thumbnail badges, glass snackbar, glass refresh indicator, glass top bar and glass player controls as liquid glass, or to turn off the glass everywhere. Before Android 13 a simpler glass is drawn",
     "enabled": true
   },
   {
@@ -639,7 +669,7 @@
   {
     "options": [],
     "name": "Fullscreen video scale",
-    "description": "Adds options to stretch or zoom videos to fill the screen in fullscreen mode, or to align videos to the top or bottom of the screen",
+    "description": "Adds options to stretch or zoom videos to fill the screen in fullscreen mode, or to align videos to the top or bottom of the screen or away from the camera cutout",
     "enabled": true
   },
   {
@@ -661,7 +691,7 @@
       }
     ],
     "name": "Player icon style",
-    "description": "Adds an option to change the style of the player button icons.",
+    "description": "Adds options to change the style and the color of the player button icons.",
     "enabled": true
   },
   {
@@ -686,6 +716,12 @@
     "options": [],
     "name": "Reverse playlist autoplay",
     "description": "Adds an option to autoplay playlists in reverse order, from the last video to the first",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Glass refresh indicator",
+    "description": "Adds an option to show the circle of pull to refresh as glass, with the feed blurred behind it",
     "enabled": true
   },
   {
@@ -773,7 +809,7 @@
   {
     "options": [],
     "name": "Snackbar",
-    "description": "Adds options to hide the snackbar or change its colors and shape",
+    "description": "Adds options to hide the snackbar, draw it as glass, or change its colors and shape",
     "enabled": true
   },
   {
@@ -853,6 +889,18 @@
     "options": [],
     "name": "Bypass image region restrictions",
     "description": "Adds an option to use a different host for user avatar and channel images and can fix missing images that are blocked in some countries",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Uncensor thumbnails",
+    "description": "Adds an option to show the thumbnails that YouTube blurs as sensitive content without the blur",
+    "enabled": true
+  },
+  {
+    "options": [],
+    "name": "Glass top bar",
+    "description": "Adds options to show the top bar of the Home feed as glass, with the feed blurred behind it. This patch works with YouTube 21.49 and newer",
     "enabled": true
   },
   {
@@ -1017,6 +1065,12 @@
   },
   {
     "options": [],
+    "name": "Ignore audio focus",
+    "description": "Adds an option to play at the same time as other apps that play or record sound",
+    "enabled": true
+  },
+  {
+    "options": [],
     "name": "Skip silence",
     "description": "Adds an option to automatically skip silent pauses in audio playback",
     "enabled": true
@@ -1066,7 +1120,7 @@
   {
     "options": [],
     "name": "Playback speed",
-    "description": "Adds options to customize available playback speeds, set a default playback speed, and show a speed dialog button in the video player",
+    "description": "Adds options to customize available playback speeds, set a default playback speed, show a speed dialog button in the video player, and show the remaining time at the current playback speed",
     "enabled": true
   },
   {
